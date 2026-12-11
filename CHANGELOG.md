@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-12
+
+### Changed
+
+- Releases are published from the `tknf/stimulus-ui` GitHub Actions release workflow through npm trusted publishing, with provenance. The package contents are unchanged from 0.2.0.
+
 ## [0.2.0] - 2026-09-26
 
 ### Added
