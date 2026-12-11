@@ -39,9 +39,8 @@ is not evidence that a version is available.
    Reuse successful checks only when their inputs are unchanged. Record the
    Chromium, Firefox, and WebKit results and any compatibility observations.
    A failed check or unverified blocking manual check prevents publication.
-5. Inspect package name, version, files, exports, and the release diff. Confirm
-   that the repository has the `NPM_TOKEN` secret by name only; never read or copy
-   credentials. Stage explicit paths only when authorized.
+5. Inspect package name, version, files, exports, and the release diff. Never read or
+   copy credentials. Stage explicit paths only when authorized.
 
 ## Publish
 
@@ -52,7 +51,7 @@ is not evidence that a version is available.
    before tagging; do not infer permission to merge from permission to prepare.
 3. Create the annotated tag `vX.Y.Z` on that exact commit. Verify remote state,
    then push the tag without force. The tag triggers
-   `.github/workflows/release.yml`, which publishes with `NPM_TOKEN` and provenance.
+   `.github/workflows/release.yml`, which publishes through npm trusted publishing with provenance.
 4. Verify both the GitHub Actions result and the npm version before reporting
    success. If the workflow fails, inspect its failed step and registry state
    before considering another attempt; do not fall back to a manual publish.
